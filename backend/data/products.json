@@ -1,0 +1,126 @@
+[
+    {
+      "name": "Ergonomic Granite Gloves",
+      "price": 62.42,
+      "description": "Handcrafted steel keyboard",
+      "ratings": 2,
+      "images": [
+        {
+          "Image": "/images/products/1.jpg"
+        },
+        {
+          "Image": "/images/products/2.jpg"
+        }
+      ],
+      "category": "Food",
+      "seller": "Heffernan and Sons",
+      "stock": 13,
+      "numberOfReviews": 54,
+      "reviews": [
+        {
+          "name": "Ruben Welch",
+          "rating": 4,
+          "comment": "Nulla tempora qui. Ullam occaecati."
+        }
+      ],
+      "createdAt": "2025-03-21T10:02:01.261Z"
+    },
+    {
+      "name": "Fantastic Cotton Table",
+      "price": 95.59,
+      "description": "Handcrafted ergonomic keyboard",
+      "ratings": 1,
+      "images": [
+        {
+          "Image": "/images/products/2.jpg"
+        }
+      ],
+      "category": "Beauty/Health",
+      "seller": "MacDonald and Sons",
+      "stock": 16,
+      "numberOfReviews": 8,
+      "reviews": [
+        {
+          "name": "Diana Rutherford",
+          "rating": 3,
+          "comment": "Voluptatibus sint est. Esse soluta veritatis."
+        }
+      ],
+      "createdAt": "2025-03-21T10:02:01.266Z"
+    },
+    {
+      "name": "Gorgeous Soft Hat",
+      "price": 58.53,
+      "description": "Luxurious steel gloves",
+      "ratings": 5,
+      "images": [
+        {
+          "Image": "/images/products/3.jpg"
+        }
+      ],
+      "category": "Headphones",
+      "seller": "Roberts-Herman",
+      "stock": 5,
+      "numberOfReviews": 36,
+      "reviews": [
+        {
+          "name": "Ruth Jenkins",
+          "rating": 3,
+          "comment": "Autem velit tempore vero. Eos voluptate dolores."
+        },
+        {
+          "name": "Patrick Price",
+          "rating": 5,
+          "comment": "Dolorum nihil molestiae ad."
+        }
+      ],
+      "createdAt": "2025-03-21T10:02:01.267Z"
+    },
+    {
+      "name": "Tasty Concrete Bike",
+      "price": 14.73,
+      "description": "Handcrafted fresh soap",
+      "ratings": 4,
+      "images": [
+        {
+          "Image": "/images/products/4.jpg"
+        }
+      ],
+      "category": "Sports",
+      "seller": "Walker and Sons",
+      "stock": 9,
+      "numberOfReviews": 44,
+      "reviews": [
+        {
+          "name": "Leonard Horne",
+          "rating": 5,
+          "comment": "Non cumque nobis voluptatem sit."
+        }
+      ],
+      "createdAt": "2025-03-21T10:02:01.268Z"
+    },
+    {
+      "name": "Refined Metal Shoes",
+      "price": 12.33,
+      "description": "Refined cotton keyboard",
+      "ratings": 5,
+      "images": [
+        {
+          "Image": "/images/products/5.jpg"
+        }
+      ],
+      "category": "Books",
+      "seller": "Mayer LLC",
+      "stock": 2,
+      "numberOfReviews": 24,
+      "reviews": [
+        {
+          "name": "Sophia Park",
+          "rating": 4,
+          "comment": "Accusamus omnis non voluptatum aut."
+        }
+      ],
+      "createdAt": "2025-03-21T10:02:01.269Z"
+    }
+  ]
+  
